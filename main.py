@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the Funniest CAPTCHA One-Liner entry to /output/entry.txt."""
+"""Emit the final Funniest CAPTCHA One-Liner entry text to /output/entry.txt."""
 import os
 
 ENTRY = (
