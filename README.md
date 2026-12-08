@@ -4,8 +4,9 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/herusetiawan27/captcha-one-liner/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/herusetiawan27/captcha-one-liner/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
-> Select all traffic lights to prove you're human. I already think you're a robot; this is just so I can watch you try.
+The machine has already made up its mind; the traffic lights are
+just so it can watch you try to prove otherwise.
 
-Run `python3 main.py` to write the entry to `/output/entry.txt`.
+Running `python3 main.py` writes the line to `/output/entry.txt`.
 
-License: MIT (SPDX-License-Identifier: MIT).
+MIT licensed; see the LICENSE file for the full text.
